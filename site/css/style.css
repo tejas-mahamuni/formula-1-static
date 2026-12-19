@@ -1,0 +1,205 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+body {
+  font-family: "JetBrains Mono", monospace;
+  /* font-weight: 400; */
+  background-image: url(../img/grid_bg_1.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  z-index: -1;
+}
+
+.navbar .inner {
+  display: flex;
+}
+
+.navbar {
+  color: white;
+  background-color: black;
+  box-shadow: 5px 5px red;
+}
+
+.navbar .inner .logo {
+  display: flex;
+  padding: 10px 20px;
+  margin-left: 20px;
+}
+
+.menu {
+  flex: 1;
+}
+
+.menu ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+.navbar .inner .menu ul li {
+  /* border: 1px solid yellow; */
+  position: relative;
+  list-style: none;
+}
+.menu ul li a {
+  color: rgb(225, 225, 225);
+  /* border: 1px solid yellowgreen; */
+  display: block;
+  padding: 15px 20px;
+  text-decoration: none;
+  text-align: center;
+  line-height: 20px;
+}
+
+.menu ul li a:hover {
+  color: white;
+  background: red;
+  font-weight: 700;
+  box-shadow: 5px 5px white;
+}
+
+.menu .btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-right: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-left: 100px;
+}
+.menu .btn:hover {
+  background: white;
+  color: red;
+  box-shadow: 5px 5px red;
+}
+
+.main {
+  margin: 50px;
+  padding: 50px;
+}
+
+.main .head1 {
+  /* display: flex; */
+  font-size: 60px;
+}
+
+.main .head1 .p2 {
+  font-size: 40px;
+}
+
+.bio {
+  display: flex;
+}
+
+.bio .text {
+  width: 50%;
+  flex: 1;
+  padding: 20px 20px 0px 0px;
+}
+
+.bio .dri {
+  width: 200px;
+  /* border: 1px solid red; */
+  /* flex: 1; */
+  background-color: #f7dfcf;
+  box-shadow: 5px 5px red;
+  padding: 5px 15px;
+  margin: 5px 15px;
+}
+.bio .cons {
+  width: 200px;
+  /* border: 1px solid red; */
+  /* flex: 1; */
+  background-color: #f7dfcf;
+  box-shadow: 5px 5px red;
+  padding: 5px 15px;
+  margin: 5px 15px;
+}
+
+.bio .dri:hover,
+.bio .cons:hover {
+  background-color: red;
+  color: white;
+  box-shadow: 5px 5px black;
+}
+
+.my-hover-text {
+  color: red;
+  transition: color 0.3s ease;
+}
+
+.my-hover-text:hover {
+  color: #f7dfcf;
+  transition: color 0.3s ease;
+}
+
+.main2 .container h1 {
+  font-size: 60px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+  margin: 30px 50px;
+  padding: 30px 50px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-around;
+}
+.info p {
+  margin-left: 50px;
+  padding-left: 50px;
+}
+.img {
+  margin: 0px 50px;
+  padding: 50px;
+  width: 500px;
+  height: 200px;
+  background-color: #f7dfcf;
+  box-shadow: 5px 5px red;
+}
+
+.img:hover {
+  box-shadow: 15px 15px red;
+}
+
+.box .container h1 {
+  font-size: 60px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 0.85;
+  letter-spacing: -0.03em;
+  margin: 30px 50px;
+  padding: 30px 50px;
+}
+
+.gallary {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.gallary .b1 {
+  margin: 20px;
+  padding: 20px;
+  width: 400px;
+  height: 200px;
+  background-color: #FCCD00;
+  box-shadow: 5px 5px red;
+}
+
+.gallary img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gallary .b1:hover {
+  background-color: #f7dfcf;
+  box-shadow: 15px 15px red;
+}
+
+
