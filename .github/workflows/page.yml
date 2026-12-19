@@ -1,7 +1,7 @@
 name: Pages Deploy
 on: [push]
 
-job:
+jobs:
   tests:
     runs-on: ubuntu-latest
     steps:
